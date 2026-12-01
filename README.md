@@ -1,73 +1,33 @@
-# 🐱 Projet S1 - Jeu « EsCATe Game »
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=MrChr0ma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
+</p>
 
-## 📝 Description
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Cybersecurity+%F0%9F%94%90;DevOps+%7C+Docker+%7C+Kubernetes+%F0%9F%90%B3;Building+labs+and+breaking+them+%F0%9F%A7%AA" />
+</p>
 
-Ce projet consiste à développer un jeu de plateau à deux joueurs nommé **EsCATe Game**.  
-Dans ce jeu, un groupe de chats est retenu dans une pension par deux gardiens. L’objectif pour le premier joueur est de faire s’échapper un maximum de chats, tandis que le second joueur tente de les capturer avant leur fuite.
+### 🛠️ Stack
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,js,ts,nodejs,express,postgres&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,kali,bash,powershell,windows,git&theme=dark" />
+</p>
 
-## 🎯 Objectif
+### 📂 Projects
 
-Coder un jeu de plateau à deux joueurs où :
-- Un joueur contrôle **14 chats** qui tentent de s’évader.
-- L’autre joueur contrôle **2 gardiens** qui tentent de capturer les chats.
+| Project | Stack |
+|---|---|
+| 🛡️ [kali-pentest-mcp-server](https://github.com/MrChr0ma/kali-pentest-mcp-server) — MCP server exposing Kali pentest tools to an AI client (home lab) | <img src="https://skillicons.dev/icons?i=python,docker,kali" height="28"/> |
+| 🐳 [secure-docker-k8s-deploy](https://github.com/MrChr0ma/secure-docker-k8s-deploy) — Hardened nginx + Flask + PostgreSQL stack on Docker & K3s | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,flask,postgres" height="28"/> |
+| 🖥️ [hyperv-ad-lab](https://github.com/MrChr0ma/hyperv-ad-lab) — Automated Active Directory lab on Hyper-V | <img src="https://skillicons.dev/icons?i=powershell,windows" height="28"/> |
+| 🔑 [Kerberos protocol](https://github.com/MrChr0ma/SAE-AC2-Protocoles-d-authentification-reseau-Kerberos) — Simplified Kerberos (AS, TGS, tickets) | <img src="https://skillicons.dev/icons?i=python" height="28"/> |
+| 📚 [library-manager-web](https://github.com/MrChr0ma/library-manager-web) — REST API + web front end | <img src="https://skillicons.dev/icons?i=nodejs,express,js" height="28"/> |
+| 📢 [Cybersecurity awareness campaign](https://github.com/MrChr0ma/SAE-campagne-d-information-sur-la-cybersecurite) | <img src="https://skillicons.dev/icons?i=ts" height="28"/> |
+| 🐱 [EsCATe Game](https://github.com/MrChr0ma/Projet-Epita-S1---EsCATe-Game) — Two-player board game | <img src="https://skillicons.dev/icons?i=python" height="28"/> |
 
----
-
-## 🧩 Principe du jeu
-
-### Plateau
-- Plateau carré de **11x11 cases**.
-- Contient :
-  - Une **zone de départ** pour les chats (14 cases au centre en bas).
-  - Un **bassin d’eau** infranchissable (6 cases au centre).
-  - **Trois sorties** en (1, F), (5, A) et (5, K).
-
-### Acteurs
-- **14 chats** : débutent dans la zone réservée.
-- **2 gardiens** : débutent en (2, C) et (2, I).
-- **9 robots aspirateurs** : placés aléatoirement en début de partie.
-
-### Déplacements
-- Tous les acteurs se déplacent d’**au plus une case par tour** (horizontale, verticale ou diagonale – sauf les robots qui ne se déplacent qu’horizontalement ou verticalement).
-- Les gardiens peuvent **sauter par-dessus les robots**.
-- Le bassin est **infranchissable** pour tous.
-
-### Phases d’un tour
-1. **Phase Chats** : Déplacement de 7 chats (au choix).
-2. **Phase Gardiens** : Déplacement des 2 gardiens.
-3. **Phase Robots** : Chaque robot a 1 chance sur 3 de se déplacer aléatoirement.
-
-### Fin de manche et victoire
-- Une manche se termine quand **tous les chats ont quitté le plateau** (évadés ou capturés).
-- Chaque chat évadé rapporte **1 point**.
-- Les rôles sont **inversés** à la manche suivante.
-- La partie se joue en **2 manches**.
-- Le gagnant est le joueur avec le **plus de points**.
-
----
-
-## ⚙️ Contraintes imposées
-
-### Fonctionnalités de base
-- Jeu à 2 joueurs respectant les règles décrites.
-- Affichage du plateau dans le terminal.
-
-### Fonctionnalités additionnelles
-Deux fonctionnalités supplémentaires doivent être implémentées, par exemple :
-- Sauvegarder / charger une partie.
-- Ajouter un chat avec un rôle spécial.
-- ... ou toute autre idée enrichissant le jeu.
-
----
-
-## 👥 Auteurs
-
-Projet réalisé dans le cadre du Bachelor Cybersécurité à EPITA – Année 2025-26.
-
----
-
-## 📄 Licence
-
-Ce projet est un travail académique et n’est pas destiné à une utilisation commerciale.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrChr0ma/MrChr0ma/output/snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/MrChr0ma/MrChr0ma/output/snake.svg" />
+  </picture>
+</p>
