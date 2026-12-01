@@ -37,14 +37,13 @@
 | [**library-manager-web**](https://github.com/MrChr0ma/library-manager-web) | REST API and web client for library management | <img src="https://skillicons.dev/icons?i=nodejs,express,js" height="26"/> |
 | [**Cybersecurity Awareness**](https://github.com/MrChr0ma/SAE-campagne-d-information-sur-la-cybersecurite) | Security awareness campaign website | <img src="https://skillicons.dev/icons?i=ts" height="26"/> |
 
-<details>
-<summary><b>Other work</b></summary>
+## Featured Projects
 <br/>
 
-- **Process Injection (MITRE ATT&CK T1055.002)** — C++ reimplementation of a technique used by malware, built to understand how it works
-- **Web Application Security Audit** — vulnerability assessment and audit report, team of four
-- **Phishing Incident Response** — incident analysis and remediation plan
-- **IT Asset Management** — hardware inventory, access rights and network map for a fictional company
+- **Process Injection (MITRE ATT&CK T1055.002)** ~ C++ reimplementation of a technique used by malware, built to understand how it works
+- **Web Application Security Audit** ~ vulnerability assessment and audit report, team of four
+- **Phishing Incident Response** ~ incident analysis and remediation plan
+- **IT Asset Management** ~ hardware inventory, access rights and network map for a fictional company
 
 </details>
 
