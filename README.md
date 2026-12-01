@@ -26,11 +26,6 @@
 | **Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,windows&theme=dark" height="36"/> |
 | **Security & Tools** | <img src="https://skillicons.dev/icons?i=kali,git,github,vscode&theme=dark" height="36"/> |
 
-## Highlights
-
-- **CTF** — ranked **68th out of 1,154 teams** (top 6%) in my first competition
-- **Root-Me** — regular challenge practice
-
 ## Featured Projects
 
 | Project | Description | Stack |
